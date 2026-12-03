@@ -30,3 +30,14 @@
 
 [calculator](./homework/calculator)
 ![Alt homework11](./homework/calculator.png)
+
+[Pebble Placement](./homework/PebblePlacement.pde)
+
+[BreadthFirstSearch](./homework/BreadthFirstSearch.pde)
+![Alt homework11](./homework/BreadthFirstSearch.png)
+
+[DeathFirstSearch](./homework/DeathFirstSearch.pde)
+![Alt homework11](./homework/DeathFirstSearch.png)
+
+[MinimumSpanningTree](./homework/MinimumSpanningTree.pde)
+![Alt homework11](./homework/MinimumSpanningTree.png)
